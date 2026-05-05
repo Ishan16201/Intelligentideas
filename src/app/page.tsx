@@ -4,6 +4,8 @@ import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import InnovativeBackground from "@/components/InnovativeBackground";
+import Logo from "@/components/Logo";
+import Footer from "@/components/Footer";
 import { servicesData } from "@/data/services";
 
 export default function Home() {
@@ -34,9 +36,9 @@ export default function Home() {
       <div className="relative z-10">
         {/* Navigation */}
         <nav className="flex justify-between items-center p-6 md:px-12 max-w-7xl mx-auto">
-          <div className="font-bold text-2xl tracking-tighter text-slate-800">
-            Intelligent<span className="font-light text-slate-500">Ideas</span>
-          </div>
+          <Link href="/">
+            <Logo />
+          </Link>
           <div>
             <button className="hidden md:inline-flex items-center px-6 py-2 rounded-full font-medium text-slate-700 transition-all duration-300 shadow-neumorphic hover:shadow-neumorphic-inset">
               Client Portal
@@ -116,12 +118,7 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Footer */}
-        <footer className="py-12 border-t border-slate-200/50">
-          <div className="max-w-7xl mx-auto px-6 text-center text-slate-500 text-sm">
-            <p>&copy; {new Date().getFullYear()} Intelligent Ideas. Building intelligent success.</p>
-          </div>
-        </footer>
+        <Footer />
       </div>
     </div>
   );

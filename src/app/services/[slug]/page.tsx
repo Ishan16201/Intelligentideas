@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { ArrowLeft, CheckCircle2 } from "lucide-react";
 import InnovativeBackground from "@/components/InnovativeBackground";
+import Logo from "@/components/Logo";
+import Footer from "@/components/Footer";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -27,12 +29,15 @@ export default async function ServicePage({ params }: PageProps) {
 
       <div className="relative z-10">
         {/* Navigation */}
-        <nav className="flex items-center p-6 md:px-12 max-w-5xl mx-auto mb-12">
+        <nav className="flex items-center justify-between p-6 md:px-12 max-w-5xl mx-auto mb-12">
+          <Link href="/">
+            <Logo />
+          </Link>
           <Link 
             href="/" 
             className="flex items-center gap-2 px-6 py-3 rounded-full font-medium text-slate-600 bg-[#f0f4f8] shadow-neumorphic hover:shadow-neumorphic-inset transition-all duration-300"
           >
-            <ArrowLeft className="w-4 h-4" /> Back to Home
+            <ArrowLeft className="w-4 h-4" /> Back
           </Link>
         </nav>
 
@@ -110,12 +115,7 @@ export default async function ServicePage({ params }: PageProps) {
           </div>
         </section>
 
-        {/* Footer */}
-        <footer className="py-12 border-t border-slate-200/50">
-          <div className="max-w-7xl mx-auto px-6 text-center text-slate-500 text-sm">
-            <p>&copy; {new Date().getFullYear()} Intelligent Ideas. Building intelligent success.</p>
-          </div>
-        </footer>
+        <Footer />
       </div>
     </div>
   );
