@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f0f4f8;
+  --foreground: #334155;
+  --primary: #64748b;
+  --neumorphic-light: #ffffff;
+  --neumorphic-dark: #d1d5db;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  
+  --shadow-neumorphic: 8px 8px 16px var(--neumorphic-dark), -8px -8px 16px var(--neumorphic-light);
+  --shadow-neumorphic-inset: inset 8px 8px 16px var(--neumorphic-dark), inset -8px -8px 16px var(--neumorphic-light);
+  --shadow-neumorphic-sm: 4px 4px 8px var(--neumorphic-dark), -4px -4px 8px var(--neumorphic-light);
+  --shadow-neumorphic-inset-sm: inset 4px 4px 8px var(--neumorphic-dark), inset -4px -4px 8px var(--neumorphic-light);
+  --shadow-neumorphic-lg: 12px 12px 24px var(--neumorphic-dark), -12px -12px 24px var(--neumorphic-light);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  @apply antialiased selection:bg-slate-300 selection:text-slate-900;
+}
+
